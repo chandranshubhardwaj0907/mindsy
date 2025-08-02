@@ -1,0 +1,7 @@
+.env
+__pycache__/
+sample_doc.docx
+ToDo.txt
+SE*
+uploaded_documents/
+test*
