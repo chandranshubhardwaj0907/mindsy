@@ -49,7 +49,7 @@ cd mindsy.ai
 ### 2. Get an API key from Google
 1. Head to [Google AI Studio](https://ai.google.dev/gemini-api/docs) and get an API key for the Gemini 1.5 Flash model. It is free of cost and has a rate limit of 15 RPM and 1 million TPM (tokens per minute).
 
-2. Open the `sample.env` file in the root directory and paste your API key.
+2. Open the `sample.env` file in the root directory and paste your API key...
    ```bash
    gemini_key = "YOUR_API_KEY" # do not rename the variable 'gemini_key'.
    ```
